@@ -1,0 +1,2 @@
+# student Registration log
+id | Name|Deparment|status
