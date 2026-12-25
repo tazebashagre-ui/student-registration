@@ -1,2 +1,4 @@
 # student Registration log
 id | Name|Deparment|status
+wldu-171516|software|approve
+wldu-1716056|abebe|software|approve
