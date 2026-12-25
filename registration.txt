@@ -2,3 +2,4 @@
 id | Name|Deparment|status
 wldu-171516|tazeb|software|approve
 wldu-1716056|abebe|software|approve
+validation rule:university ID must be unique.
